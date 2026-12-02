@@ -6,7 +6,7 @@ This website will allow Camera Club members to vote for photographs in Club comp
 
 Use your phone camera to scan the QR code to join the hotspot:
 
-![image](images/mcc-join-network.png)
+![image](images/mcc-wireless-join-GL-SFT1200-14d.png)
 
 ## Opening the web page
 
@@ -21,7 +21,7 @@ or just type:
 
 You can also open the page by using your camera to scan the second QR code:
 
-![image](images/mcc-open-page.png)
+![image](images/mcc-wireless-open-GL-SFT1200-14d.png)
 
 This will bring the page to sign in. Type the PIN ("*123456*") in the box and tap "```join```":
 
